@@ -10,7 +10,7 @@ class Solution {
 		
 		//2. 결과를 저장할 2차원 배열 초기화
 		int[][] answer = new int[r1][c2];
-		
+    
 		//3. 첫 번째 행렬 arr1의 각 행과 두 번째 행렬 arr2의 각 열에 대해 
 		for (int i = 0; i < r1; i++) {
 				for(int j = 0; j < c2; j++) {
